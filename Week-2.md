@@ -48,7 +48,7 @@ This adds it after my P element. Then by adding content="" u can edit this conte
 Then as least i wanted to work more with radiobuttons, the slider was very familiar to me but it is still js...
 So i begin to experiment with radiobuttons. i started off with a section containing my buttons in HTML
 
- section>
+ <section>
         <ul>
           <li>
             <input
@@ -83,7 +83,7 @@ So i begin to experiment with radiobuttons. i started off with a section contain
           </li>
           <li></li>
         </ul>
-      /section>
+      </section>
 
 Then for the css, i made everything the label, hiding input. Meaning that when u click on the label (secretly the input), the label should change.
 I did this with the follwing code:
