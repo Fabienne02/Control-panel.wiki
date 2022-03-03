@@ -85,7 +85,7 @@ Gedaan met de volgende css code:
 
 Tenslotte heb ik een darkmode toegevoegd door middel van een checkbox. Hierbij heb ik de main zo gestreched dat hij over de body ligt en hierdoor kon in hem met de checkbox veranderen. 
 
-# <img src="./assets/week2-dark.jpg" width="100%" alt="banner">
+![Dark mode](https://github.com/Fabienne02/Control-panel/blob/main/assets/week2-dark.jpg)
 
 De code:
 `/* DARK MODE */`
