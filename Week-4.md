@@ -18,3 +18,12 @@ Slider opmaak https://www.cssportal.com/style-input-range/
 rotating fan https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/rotate()
 
 hide checkboxes (van sanne) https://codepen.io/Fabienne02/pen/LYOXwwd
+
+Daarnaast heb ik gexperimenteerd met custom properties
+```:root {```
+  ```--shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);```
+  ```--orange: rgb(255, 153, 0);```
+  ```--darkgrey: #383838;```
+  ```--grey: #575757;```
+  ```--lightgrey: #919191;```
+```}```
