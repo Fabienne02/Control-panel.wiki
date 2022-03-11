@@ -5,7 +5,7 @@ My first idea was making a tempeture indicator with a conic gradient blue to red
 With slider i want to making the gradient turn making it look like the color is turing "hotter"
 This is done with the conic gradient and a rotate working with the data numbers from the slider.
 
-```background: conic-gradient(
+``background: conic-gradient(
     #30416d,
     #96b2ff,
     #c7bc7f,
@@ -24,7 +24,7 @@ This is done with the conic gradient and a rotate working with the data numbers 
 }```
 
 ```[data-s1-x="2"] + body section:nth-of-type(1) div:nth-of-type(1) {
-  transform: rotate(10deg);```
+  transform: rotate(10deg);``
 
 Etc...
 
