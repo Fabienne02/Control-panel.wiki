@@ -23,8 +23,8 @@ This is done with the conic gradient and a rotate working with the data numbers 
   transform: rotate(-20deg);
 }```
 
-```[data-s1-x="2"] + body section:nth-of-type(1) div:nth-of-type(1) {
-  transform: rotate(10deg);``
+`[data-s1-x="2"] + body section:nth-of-type(1) div:nth-of-type(1) {
+  transform: rotate(10deg);`
 
 Etc...
 
