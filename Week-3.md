@@ -4,12 +4,14 @@ In deze week heb ik de eerste dag geprobeerd de slider en button het zelfde elem
 Hierbij zouden ze elkaar moeten kunnen overwrite en dus een gelijk oproeping hebben.
 Dit heb ik gedaan door een klein stukje javascript toe te voegen:
 
-```const radioButtons = document.querySelectorAll("input[type='radio'")
+```
+const radioButtons = document.querySelectorAll("input[type='radio'")
 const slider = document.querySelector("input[type='range']")
 radioButtons.forEach(radioButton=>{
 radioButton.addEventListener("click", function () {
 const value = radioButton.dataset.temp
-slider.value = value ```
+slider.value = value 
+```
 
 Hierbij als de knop word ingedrukt zal de temperatuur rules van temp veranderen, en de slider zou hier aan mee veranderen.
 Hierbij liep ik bij een groot probleem dat als de knop was ingedrukt de slider niet meer werkte, dit kwam omdat de selector van de knop te specafiek
