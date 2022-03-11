@@ -7,7 +7,8 @@ Hierbij was hij erg gevoelens voor download pop-ups en de inspecteer tab, waar a
 mooi en bruikbaar blijft.
 
 Ook heb ik de dark mode verder uitgebreid door deze compatible is met de dark mode instelling op je computer
-door de mediaquery: ```@media (prefers-color-scheme: dark)```
+door de mediaquery: 
+```@media (prefers-color-scheme: dark)```
 
 Ook heb ik alle bronnen in de read.me verwerkt en in mijn CSS code
 
@@ -23,10 +24,10 @@ rotating fan https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function
 hide checkboxes (van sanne) https://codepen.io/Fabienne02/pen/LYOXwwd
 
 Daarnaast heb ik gexperimenteerd met custom properties
-```:root {```
-  ```--shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);```
-  ```--orange: rgb(255, 153, 0);```
-  ```--darkgrey: #383838;```
-  ```--grey: #575757;```
-  ```--lightgrey: #919191;```
-```}```
+```:root {
+  --shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  --orange: rgb(255, 153, 0);
+  --darkgrey: #383838;
+  --grey: #575757;
+  --lightgrey: #919191;
+}```
